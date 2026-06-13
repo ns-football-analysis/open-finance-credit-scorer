@@ -1,0 +1,10 @@
+# Python bytecode cache
+__pycache__/
+*.pyc
+
+# Streamlit local state
+.streamlit/
+
+# Large model artifacts (Optional, but best practice if they exceed 100MB. 
+# Our pickle file is tiny, so we can commit it, but let's ignore system temp files)
+*.tmp
